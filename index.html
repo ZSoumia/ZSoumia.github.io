@@ -1,460 +1,305 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
+<html lang="en-GB" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- Basic -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">   
-   
-    <!-- Mobile Metas -->
-    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
- 
-     <!-- Site Metas -->
-    <title>Soumia Zohra El Mestari| Personal WebSite</title>
-    <meta name="keywords" content="soumia-zohra-el-mestari website; ZSoumia">
-    <meta name="description" content="Personal WebSite and portfolio">
-    <meta name="author" content="Soumia Zohra El Mestari">
-    <meta property="og:site_name" content="Soumia Zohra El Mestari">
-    <meta name="google-site-verification" content="tf5VYQyuWjpUmqYBD_RWS1p3rjBKKrJSnu9Gpf7irTA" />
-    <!-- trying -->
-    <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+  <title>Soumia Zohra El Mestari | Machine Learning &amp; Security Researcher</title>
+  <meta name="description" content="Soumia Zohra El Mestari is a postdoctoral researcher working on privacy and security in machine learning, backdoors in large language models, and EU data protection law.">
+  <meta name="author" content="Soumia Zohra El Mestari">
+  <link rel="canonical" href="https://zsoumia.github.io/">
 
-    <!-- Site Icons -->
-    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <!-- Open Graph / social previews -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Soumia Zohra El Mestari | Machine Learning &amp; Security Researcher">
+  <meta property="og:description" content="Postdoctoral researcher working on privacy and security in machine learning, LLM backdoors, and EU data protection law.">
+  <meta property="og:url" content="https://zsoumia.github.io/">
+  <meta property="og:image" content="https://zsoumia.github.io/assets/photo-1.jpg">
+  <meta name="twitter:card" content="summary">
 
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <!-- Site CSS -->
-    <link rel="stylesheet" href="style.css">
-    <!-- Responsive CSS -->
-    <link rel="stylesheet" href="css/responsive.css">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/custom.css">
-	<script src="js/modernizr.js"></script> <!-- Modernizr -->
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
+  <!-- Apply saved theme before paint to avoid a flash. Light is the default. -->
+  <script>
+    try {
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    } catch (e) {}
+  </script>
 
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured data helps search engines understand who this page is about -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Soumia Zohra El Mestari",
+    "url": "https://zsoumia.github.io/",
+    "image": "https://zsoumia.github.io/assets/photo-1.jpg",
+    "jobTitle": "Postdoctoral Researcher",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Luxembourg" },
+    "email": "soumia.zohra.elmestari@gmail.com",
+    "knowsAbout": ["Privacy-Preserving Machine Learning", "Machine Learning Security", "Large Language Models", "Data Protection Law"],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=TYiRvtQAAAAJ",
+      "https://github.com/ZSoumia",
+      "https://lu.linkedin.com/in/soumia-zohra-el-mestari"
+    ]
+  }
+  </script>
 </head>
-<body id="page-top" class="politics_version">
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-    <!-- LOADER -->
-    <div id="preloader">
-        <div id="main-ld">
-			<div id="loader"></div>  
-		</div>
-    </div><!-- end loader -->
-    <!-- END LOADER -->
-	
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
-      <div class="container">
-        <a class="navbar-brand js-scroll-trigger" href="#page-top">
-			<!--<img class="img-fluid" src="images/logo.png" alt="" /> -->
-		</a>
-        <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-          Menu
-          <i class="fa fa-bars"></i>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarResponsive">
-          <ul class="navbar-nav text-uppercase ml-auto">
-            <li class="nav-item">
-              <a class="nav-link js-scroll-trigger active" href="#home">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link js-scroll-trigger" href="#about">About Me</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link js-scroll-trigger" href="#services">Skills</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link js-scroll-trigger" href="#portfolio">Portfolio</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link js-scroll-trigger" href="#testimonials">Testimonials</a>
-            </li>
-			<li class="nav-item">
-              <a class="nav-link js-scroll-trigger" href="#blog">Blog</a>
-            </li>
-			<li class="nav-item">
-              <a class="nav-link js-scroll-trigger" href="#contact">Contact Me</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-	
-	<section id="home" class="main-banner parallaxie" style="background: url('uploads/back.jpg')">
-		<div class="heading">
-			<h1>hello i'm Soumia</h1>
-			<p>"We are all just like stars: When we burn more we glow much more"</p>
-			<h3 class="cd-headline clip is-full-width">
-				<span>I am a </span>
-				<span class="cd-words-wrapper">
-					<b class="is-visible">Machine Learning Engineer</b>
-					<b>Privacy Person</b>
-					<b>Data Analyst</b>
-					<b>Learner</b>
-                    <b>Writer</b>
-				</span>
-			</h3>
-		</div>
-	</section>
-
-
-
-    <div id="about" class="section wb">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6">
-                    <div class="message-box">                        
-                        <h2>About Soumia.</h2>
-                        <p>I hold an engineering degree and a masters in computer science. My main field of interest lays at the intersection of Machine learning and Cyber Security.More precisely:Privacy Preserving Machine Learning,Because intelligence can't be more than your data and performance shouldn't harm privacy.I am a technical Mentor and a community mentors Team Lead  and a Crypto Team member at OpenMined .</p>
-						<p>I started my journey from Udacity's scholarships. I hold a data analyst, Deep Learning, Deep Reinforcement Learning, Computer Vision Nanodegrees.</p>
-                        <p>I love exploring new ideas, improving concepts and mixing out things and solutions. They called it Research I call it Curiosity :D </p>
-                        <p>Outside of PPML and Tech, I write and love learning new languages. I workout and I am fond of material arts especially boxing and I wish I can one day learn to play guitar. I also enjoy travelling and seeing new cultures. </p>
-
-                        <a href="uploads/resume.pdf" class="sim-btn btn-hover-new" data-text="Download CV"><span>Download CV</span></a>
-                    </div><!-- end messagebox -->
-                </div><!-- end col -->
-
-                <div class="col-md-6">
-                    <div class="right-box-pro wow fadeIn">
-                        <img src="uploads/d.jpg" alt="" class="img-fluid img-rounded">
-                    </div><!-- end media -->
-                </div><!-- end col -->
-            </div><!-- end row -->
-        </div><!-- end container -->
-    </div><!-- end section -->
-	
-    <div id="services" class="section lb">
-        <div class="container">
-            <div class="section-title text-left">
-                <h3>Skills</h3>
-                <p>"Seek knowledge from cradle to the grave"</p>
-            </div><!-- end title -->
-
-            <div class="row">
-				<div class="col-md-4">
-                    <div class="services-inner-box">
-						<div class="ser-icon">
-							<i class="flaticon-idea"></i>
-						</div>
-						<h2>Machine Learning</h2>
-						<p>Deep learning, Generative models, Deep Reinforcement learning,Data analysis , Data Story telling,Computer Vision, NLP,Pytorch, Keras, OpenVino</p>
-					</div>
-                </div><!-- end col -->
-                <div class="col-md-4">
-                    <div class="services-inner-box">
-						<div class="ser-icon">
-							<i class="fa fa-lock" aria-hidden="true"></i>
-
-						</div>
-						<h2>Privacy Preserving Machine Learning </h2>
-						<p>Homomorphic Encryption <br> Differential Privacy <br> Pysyft , Crypten, SEAL , TenSEAL</p>
-					</div>
-                </div><!-- end col -->
-				<div class="col-md-4">
-                    <div class="services-inner-box">
-						<div class="ser-icon">
-					<i class="fa fa-user-secret" aria-hidden="true"></i>
-
-						</div>
-						<h2>Cyber Security</h2>
-						<p>Malware Analysis <br> Cryptography <br> <br><br></p>
-					</div>
-                </div><!-- end col -->
-				<div class="col-md-4">
-                    <div class="services-inner-box">
-						<div class="ser-icon">
-							<i class="fa fa-code" aria-hidden="true"></i>
-						</div>
-						<h2>Programming Languages</h2>
-						<p>Python, C/C++, R, Java, Java EE, Octave, Assembly, Arduino, SQL, MongoDB,PHP, HTML5, CSS3, JS. <br> <br> </p>
-					</div>
-                </div><!-- end col -->
-				<div class="col-md-4">
-                    <div class="services-inner-box">
-						<div class="ser-icon">
-							<i class="fa fa-code-fork" aria-hidden="true"></i>
-
-						</div>
-						<h2>Frameworks</h2>
-						<p>Pytorch, Pysyft, Scikit-learn, Numpy, TensorFlow, Keras, Hibernate, MatplotLib, Seaborn,Open Vino, Flask, Spring.  </p>
-					</div>
-                </div><!-- end col -->
-				<div class="col-md-4">
-                    <div class="services-inner-box">
-						<div class="ser-icon">
-                        <i class="fa fa-language" aria-hidden="true"></i>
-
-						</div>
-						<h2>Spoken Languages</h2>
-						<p>Arabic(Native), French(Native), English(Fluent, IELTS grade 7.0), Turkish(Intermediate level), Spanish(Beginner).  </p>
-					</div>
-                </div><!-- end col -->
-            </div><!-- end row -->
-        </div><!-- end container -->
-    </div><!-- end section -->
-	
-	<div id="portfolio" class="section lb">
-		<div class="container">
-			<div class="section-title text-left">
-                <h3>Portfolio</h3>
-                <p>When you don't create things, you become defined by your tastes rather than your ability.</p>
-            </div><!-- end title -->
-			
-			<div class="gallery-menu row">
-				<div class="col-md-12">
-					<div class="button-group filter-button-group text-left">
-						<button class="active" data-filter="*">All</button>
-						<button data-filter=".gal_a">Deep Learning</button>
-						<button data-filter=".gal_b">Privacy Preserving Machine Learning</button>
-						<button data-filter=".gal_c">Random</button>
-					</div>
-				</div>
-			</div>
-			
-			<div class="gallery-list row">
-				<div class="col-md-4 col-sm-6 gallery-grid gal_a">
-					<div class="gallery-single fix">
-						<img src="uploads/4.png" class="img-fluid" alt="Image">
-						<div class="img-overlay">
-							<a href="https://github.com/malware-revealer"  class="hoverbutton global-radius"><i class="fa fa-picture-o"></i></a>
-						</div>
-					</div>
-				</div>
-				
-			
-				
-				<div class="col-md-4 col-sm-6 gallery-grid gal_c">
-					<div class="gallery-single fix">
-						<img src="uploads/1.png" class="img-fluid" alt="Image">
-						<div class="img-overlay">
-							<a href="https://github.com/ZSoumia/SightOn"  class="hoverbutton global-radius"><i class="fa fa-picture-o"></i></a>
-						</div>
-					</div>
-                </div>
-                
-
-                <div class="col-md-4 col-sm-6 gallery-grid gal_a">
-					<div class="gallery-single fix">
-						<img src="uploads/2.png" class="img-fluid" alt="Image">
-						<div class="img-overlay">
-							<a href="https://github.com/ZSoumia/DCGAN-for-generating-human-faces-"  class="hoverbutton global-radius"><i class="fa fa-picture-o"></i></a>
-						</div>
-					</div>
-				</div>
-				
-				<div class="col-md-4 col-sm-6 gallery-grid gal_c">
-					<div class="gallery-single fix">
-						<img src="uploads/3.png" class="img-fluid" alt="Image">
-						<div class="img-overlay">
-							<a href="https://github.com/ZSoumia/DocsAdmin"  class="hoverbutton global-radius"><i class="fa fa-picture-o"></i></a>
-						</div>
-					</div>
-				</div>
-
-
-                <div class="col-md-4 col-sm-6 gallery-grid gal_c">
-					<div class="gallery-single fix">
-						<img src="uploads/5.png" class="img-fluid" alt="Image">
-						<div class="img-overlay">
-							<a href="https://github.com/ZSoumia/US-flights-data-story-" class="hoverbutton global-radius"><i class="fa fa-picture-o"></i></a>
-						</div>
-					</div>
-				</div>
-
-
-			</div>
-			</div>
-		</div>
-	</div>
-	
-	 <div id="testimonials" class="section wb">
-        <div class="container">
-            <div class="section-title text-left">
-                <h3>Testimonials</h3>
-                <p>Thank you to everyone who was/is/will be part of my learning journey </p>
-            </div><!-- end title -->
-
-            <div class="row">
-                <div class="col-md-12 col-sm-12">
-                    <div class="testi-carousel owl-carousel owl-theme">
-                        <div class="testimonial clearfix">
-                            <div class="desc">
-                                <h3><i class="fa fa-quote-left"></i> One of the best students in my class!</h3>
-                                <p class="lead">Given the fact that she worked under my supervision,Miss EL Mestari is a dedicated, serious, hardworking and talented programmer with good teamwork skills. The discussions I have had with my colleagues about her have confirmed to me that she is a gifted and exceptional student. Her seriousness and assimilative skills form an asset that enables her to pursue further studies.</p>
-                            </div>
-                            <div class="testi-meta">
-                                <img src="uploads/a.belfdhal.jpg" alt="" class="img-fluid alignleft">
-                                <h4>Alaa Edine Belfedhal<small>- Dr in Networks and cyber security</small></h4>
-                            </div>
-                            <!-- end testi-meta -->
-                        </div>
-                        <!-- end testimonial -->
-
-                        <div class="testimonial clearfix">
-                            <div class="desc">
-                                <h3><i class="fa fa-quote-left"></i> Good Machine Learning skills!</h3>
-                                <p class="lead">She indeed demonstrated high skills in theoretical and experimental academic courses as well as talents in research conducts especially in Artificial Intelligence, and particularly machine Learning.Moreover, she is very enthusiastic in discovering new horizons, and well qualified for training and research programs. </p>
-                            </div>
-                            <div class="testi-meta">
-                                <img src="uploads/RAHMOUN-ABDELLATIF.jpg" alt="" class="img-fluid alignleft">
-                                <h4>Abd Elatif Rahmoun <small>- Professor in AI</small></h4>
-                            </div>
-                            <!-- end testi-meta -->
-                        </div>
-                        <!-- end testimonial -->
-
-                        <div class="testimonial clearfix">
-                            <div class="desc">
-                                <h3><i class="fa fa-quote-left"></i> One of the most outstanding students</h3>
-                                <p class="lead"><br>With a great autonomy, she quickly understood lessons and provided rigorous solutions.In terms of coding, she demonstrated interesting practical skills.Her grades were usually the best in her class, and she is also very helpful with her friends.</p>
-                            </div>
-                            <div class="testi-meta">
-                                <img src="uploads/NadiaElouali.png" alt="" class="img-fluid alignleft">
-                                <h4>Nadia Elouali<small>- Human-Machine Interface lecturer</small></h4>
-                            </div>
-                            <!-- end testi-meta -->
-                        </div>
-                        <!-- end testimonial -->
-
-                    </div><!-- end carousel -->
-                </div><!-- end col -->
-            </div><!-- end row -->
-        </div><!-- end container -->
-    </div><!-- end section -->
-	
-	<div id="blog" class="section lb">
-		<div class="container">
-			<div class="section-title text-left">
-                <h3>Blog</h3>
-                <p>The best way to learn is to explain the concept to others</p>
-            </div><!-- end title -->
-			
-			<div class="row">
-				<div class="col-md-4 col-sm-6 col-lg-4">
-					<div class="post-box">
-						<div>
-							<a href="blog/generativeModeling.html"><img src="uploads/generative.jpg" class="img-fluid" alt="post-img" /></a>
-							<div class="date">
-								<span>01</span>
-								<span>Jan</span>
-							</div>
-						</div>
-						<div class="post-info">
-							<h4>Generative models</h4>
-							<ul>
-                                <li>by Soumia</li>
-                                <li>Jan 1, 2021</li>
-                            </ul>
-							<p>Generative models are a type of Neural Networks that aim to generate new data points. </p>
-						</div>
-					</div>
-				</div>
-
-
-			</div>
-			
-		</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-title" href="#top">Soumia Zohra El Mestari</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark mode">
+        <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></g></svg>
+      </button>
     </div>
-    
-<!-- Contact + footer -->
+  </header>
 
-    <div id="contact" class="section db">
-        <div class="container">
-            <!-- end title -->
+  <main id="main" class="container">
 
-            <div class="row">
-                <div class="col-sm-12">
-                  <div class="contact-mf">
-                    <div id="contact" class="box-shadow-full">
-                      <div class="row">
-                        <div class="col-md-6">
-                          <div class="title-box-2">
-                            <h5 class="title-left">
-                              Let's talk !
-                            </h5>
-                            <ul class="list-ico">
-                              <li><span class="ion-ios-location"></span> Sidi Bel Abbes, Algeria</li>
-                              <li><span class="ion-email"></span> zohra.mes96@gmail.com</li>
-                            </ul>
-                          </div>
-                          <div class="socials">
-                            <ul>
-                              <li><a href="https://www.linkedin.com/in/soumia-zohra-el-mestari/"><span class="ico-circle"><i class="ion-social-linkedin"></i></span></a></li>
-                              <li><a href="https://github.com/ZSoumia"><span class="ico-circle"><i class="ion-social-github"></i></span></a></li>
-                              <li><a href="https://twitter.com/mes_sou"><span class="ico-circle"><i class="ion-social-twitter"></i></span></a></li>
-                            </ul>
-                          </div>
-        
-                        </div>
-                        <div class="col-md-6">
-                          <div class="title-box-2 pt-4 pt-md-0">
-                            <h5 class="title-left">
-                              Get in Touch
-                            </h5>
-                          </div>
-                          <div class="col-md-12">
-                            <p class="h5 text-black" >
-                              I would love to get to know you maybe we can work on a project together or enjoy some tea !
-                            </p>
-                          </div>
-        
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-        
-        </div><!-- end container -->
-    </div><!-- end section -->
+    <!-- About -->
+    <section id="about" class="about" aria-labelledby="about-title">
+      <img class="profile-photo" src="assets/photo-1.jpg" alt="Portrait of Soumia Zohra El Mestari" width="200" height="200">
+      <div class="about-text">
+        <h1 id="about-title">Soumia Zohra El Mestari</h1>
+        <p class="role">Postdoctoral Researcher<br>SnT, University of Luxembourg</p>
 
-    
+        <p>
+          I am a postdoctoral researcher at SnT University of Luxembourg. I study how
+          machine learning models memorise and leak their training data, how
+          they can be manipulated, and what that means for protecting people's
+          data in practice.
+        </p>
+        <p>
+          My work covers privacy and security risks in machine learning, from
+          training data leakage and poisoning attacks to, more recently,
+          backdoors in large language models. I also work on the legal side,
+          mainly how EU data protection law applies to machine learning
+          systems. As part of the EU project
+          <a href="https://cordis.europa.eu/project/id/956562">LEADS</a>
+          (Legality Attentive Data Scientists), I did secondments at the
+          Italian Data Protection Authority and at the National Research
+          Council of Italy (CNR) in Pisa. I received my PhD from the University
+          of Luxembourg in 2026, supervised by Prof. Gabriele Lenzini.
+        </p>
 
-    <div class="copyrights">
-        <div class="container">
-            <div class="footer-distributed">
-                <div class="footer-left">
-                    <p class="footer-links">
-                        <a href="#">Home</a>
-                        <a href="#">Blog</a>
-                        <a href="#">Pricing</a>
-                        <a href="#">About</a>
-                        <a href="#">Faq</a>
-                        <a href="#">Contact</a>
-                    </p>
-                    <p class="footer-company-name">All Rights Reserved. &copy; 2020  Design By :
-					<a href="#">Soumia Zohra El Mestari</a></p>
-                </div>
-            </div>
-        </div><!-- end container -->
-    </div><!-- end copyrights -->
+        <ul class="links" aria-label="Profiles">
+          <li><a href="https://scholar.google.com/citations?user=TYiRvtQAAAAJ&hl=en">Google Scholar</a></li>
+          <li><a href="https://github.com/ZSoumia">GitHub</a></li>
+          <li><a href="https://lu.linkedin.com/in/soumia-zohra-el-mestari/en">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
 
+    <!-- Research interests -->
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research Interests</h2>
+      <ul class="tags">
+        <li>Privacy-preserving machine learning</li>
+        <li>Training data leakage</li>
+        <li>Poisoning &amp; backdoor attacks</li>
+        <li>LLM security</li>
+        <li>EU data protection law</li>
+        <li>Algorithmic fairness</li>
+      </ul>
+    </section>
 
+    <!-- Publications -->
+    <section id="publications" aria-labelledby="pubs-title">
+      <h2 id="pubs-title">Publications</h2>
 
-    <a href="#" id="scroll-to-top" class="dmtop global-radius"><i class="fa fa-angle-up"></i></a>
+      <h3>2026</h3>
+      <ol class="pubs">
+        <li>
+          <p class="pub-title">Personal data, generated: Generative AI through the lens of Article 4 GDPR &ndash; A position paper</p>
+          <p class="pub-authors">Maciej Krzysztof Zuziak, <span class="me">Soumia Zohra El Mestari</span></p>
+          <p class="pub-venue"><em>PriLOM Workshop</em>, 2026 (poster)</p>
+        </li>
+        <li>
+          <p class="pub-title">Poison to Detect: Detection of Targeted Overfitting in Federated Learning</p>
+          <p class="pub-authors"><span class="me">Soumia Zohra El Mestari</span>, Maciej Krzysztof Zuziak, Gabriele Lenzini</p>
+          <p class="pub-venue"><em>Proceedings on Privacy Enhancing Technologies (PoPETs)</em>, PETS 2026, issue 4, pp. 480&ndash;506</p>
+          <p class="pub-links"><a href="https://crysp.petsymposium.org/popets/2026/popets-2026-0131.php">Paper</a></p>
+        </li>
+        <li>
+          <p class="pub-title">Privacy Dynamics in Machine Learning: Safeguards, Residual Risks, and Adversarial Exploitation</p>
+          <p class="pub-authors"><span class="me">Soumia Zohra El Mestari</span></p>
+          <p class="pub-venue"><em>PhD thesis, University of Luxembourg</em>, 2026</p>
+        </li>
+      </ol>
 
-    <!-- ALL JS FILES -->
-    <script src="js/all.js"></script>
-	<!-- Camera Slider -->
-	<script src="js/jquery.mobile.customized.min.js"></script>
-	<script src="js/jquery.easing.1.3.js"></script> 
-	<script src="js/parallaxie.js"></script>
-	<script src="js/headline.js"></script>
-	<!-- Contact form JavaScript -->
-    <script src="js/jqBootstrapValidation.js"></script>
-    <script src="js/contact_me.js"></script>
-    <!-- ALL PLUGINS -->
-    <script src="js/custom.js"></script>
-    <script src="js/jquery.vide.js"></script>
+      <h3>2025</h3>
+      <ol class="pubs">
+        <li>
+          <p class="pub-title">Can Contributing More Put You at a Higher Leakage Risk? The Relationship Between Shapley Value and Training Data Leakage Risks in Federated Learning</p>
+          <p class="pub-authors"><span class="me">Soumia Zohra El Mestari</span>, Maciej Krzysztof Zuziak, Gabriele Lenzini, Salvatore Rinzivillo</p>
+          <p class="pub-venue"><em>International Conference on Security and Cryptography (SECRYPT)</em>, pp. 275&ndash;286, 2025</p>
+          <p class="pub-links"><a href="https://www.scitepress.org/Papers/2025/136390/136390.pdf">Paper</a></p>
+        </li>
+      </ol>
 
+      <h3>2024</h3>
+      <ol class="pubs">
+        <li>
+          <p class="pub-title">The conflict between algorithmic fairness and non-discrimination: An analysis of fair automated hiring</p>
+          <p class="pub-authors">Robert Lee Poe, <span class="me">Soumia Zohra El Mestari</span></p>
+          <p class="pub-venue"><em>ACM Conference on Fairness, Accountability, and Transparency (FAccT)</em>, 2024</p>
+          <p class="pub-links"><a href="https://dl.acm.org/doi/abs/10.1145/3630106.3659015">Paper</a></p>
+        </li>
+        <li>
+          <p class="pub-title">Preserving data privacy in machine learning systems</p>
+          <p class="pub-authors"><span class="me">Soumia Zohra El Mestari</span>, Gabriele Lenzini, Huseyin Demirci</p>
+          <p class="pub-venue"><em>Computers &amp; Security</em>, vol. 137, 103605, 2024</p>
+          <p class="pub-links"><a href="https://www.sciencedirect.com/science/article/pii/S0167404823005151">Paper</a></p>
+        </li>
+      </ol>
+
+      <h3>2023</h3>
+      <ol class="pubs">
+        <li>
+          <p class="pub-title">Techniques to Achieve Anonymization of Health Data: When are They Sufficient to Be Considered as Legally Complaint?</p>
+          <p class="pub-authors">Fatma Sumeyra Dogan, <span class="me">Soumia Zohra El Mestari</span>, Marietjie Botes</p>
+          <p class="pub-venue"><em>Joint European Conference on Machine Learning and Knowledge Discovery in Databases (ECML PKDD)</em>, pp. 388&ndash;400, 2023</p>
+          <p class="pub-links"><a href="https://link.springer.com/chapter/10.1007/978-3-031-74630-7_27">Paper</a></p>
+        </li>
+        <li>
+          <p class="pub-title">Technical and Legal Aspects Relating to the (Re) Use of Health Data When Repurposing Machine Learning Models in the EU</p>
+          <p class="pub-authors"><span class="me">Soumia Zohra El Mestari</span>, Fatma Sümeyra Doğan, Wilhelmina Maria Botes</p>
+          <p class="pub-venue"><em>Privacy Symposium: Data Protection Law International Convergence and Compliance with Innovative Technologies</em>, pp. 33&ndash;48, 2023</p>
+          <p class="pub-links"><a href="https://link.springer.com/chapter/10.1007/978-3-031-44939-0_3">Paper</a></p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+
+      <h3>Positions</h3>
+      <ul class="timeline">
+        <li>
+          <span class="period">2026 &ndash; now</span>
+          <span><strong>Postdoctoral Researcher</strong>, SnT, University of Luxembourg</span>
+        </li>
+        <li>
+          <span class="period">2018 &ndash; 2021</span>
+          <span><strong>Data analysis, machine learning &amp; software engineering roles</strong> (fixed-term)</span>
+        </li>
+        <li>
+          <span class="period">2020</span>
+          <span><strong>Research Intern</strong> (final-year internship), Université Sorbonne Paris Nord</span>
+        </li>
+      </ul>
+
+      <h3>Secondments &amp; Research Visits</h3>
+      <ul class="timeline">
+        <li>
+          <span class="period">2023</span>
+          <span><strong>Italian Data Protection Authority</strong>, Rome &mdash; EU project <a href="https://cordis.europa.eu/project/id/956562">LEADS</a></span>
+        </li>
+        <li>
+          <span class="period">2023</span>
+          <span><strong>Institute of Information Science and Technologies (ISTI-CNR)</strong>, Pisa &mdash; EU project <a href="https://cordis.europa.eu/project/id/956562">LEADS</a></span>
+        </li>
+      </ul>
+
+      <h3>Education</h3>
+      <ul class="timeline">
+        <li>
+          <span class="period">2022 &ndash; 2026</span>
+          <span>
+            <strong>PhD in Computer Science</strong>, SnT, University of Luxembourg<br>
+            <span class="detail">Supervised by Prof. Gabriele Lenzini</span><br>
+            <span class="detail">Marie Skłodowska-Curie Early Stage Researcher, EU project <a href="https://cordis.europa.eu/project/id/956562">LEADS</a></span>
+          </span>
+        </li>
+        <li>
+          <span class="period">2015 &ndash; 2020</span>
+          <span>
+            <strong>Engineering Degree (Diplôme d'ingénieur) &amp; MSc in Computer Science and Engineering</strong><br>
+            <span class="detail">École Supérieure en Informatique 8 Mai 1945, Sidi Bel Abbès, Algeria</span>
+          </span>
+        </li>
+        <li>
+          <span class="period">2020</span>
+          <span><strong>CMMRS Pre-doctoral Research School</strong> (Cornell, Maryland, Max Planck)</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Teaching & Supervision -->
+    <section id="teaching" aria-labelledby="teaching-title">
+      <h2 id="teaching-title">Teaching &amp; Supervision</h2>
+
+      <h3>Teaching Assistant</h3>
+      <ul class="timeline">
+        <li>
+          <span class="period">Autumn 2026</span>
+          <span><strong>Algorithms and Complexity</strong>, University of Luxembourg</span>
+        </li>
+      </ul>
+
+      <h3>Student Supervision</h3>
+      <ul class="timeline">
+        <li>
+          <span class="period">2026</span>
+          <span><strong>Master's thesis</strong>, University of Luxembourg<br>
+            <span class="detail">Detecting fileless malware through LOLBin analysis</span></span>
+        </li>
+        <li>
+          <span class="period">2025</span>
+          <span><strong>Master's thesis</strong>, University of Luxembourg<br>
+            <span class="detail">Data leakage in large language models</span></span>
+        </li>
+      </ul>
+
+      <!--
+      <h3>Programme Committee</h3>
+      <ul class="timeline">
+        <li>
+          <span class="period">20XX</span>
+          <span><strong>IEEE EDOC / CBI</strong></span>
+        </li>
+      </ul>
+      -->
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <address>
+        <p>
+          Email: <a href="mailto:soumia.zohra.elmestari@gmail.com">soumia.zohra.elmestari@gmail.com</a><br>
+          Email: <a href="mailto:soumia.elmestari@uni.lu">soumia.elmestari@uni.lu</a>
+        </p>
+      </address>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Soumia Zohra El Mestari</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
